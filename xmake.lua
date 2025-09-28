@@ -1,5 +1,5 @@
 -- Mod Options
-local mod_name = "Amethyst-Template" -- Replace with the name of your mod
+local mod_name = "ModMenu" -- Replace with the name of your mod
 local targetMajor, targetMinor, targetPatch = 1, 21, 3 -- Replace with the target minecraft version
 
 option("automated_build")

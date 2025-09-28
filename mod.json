@@ -1,9 +1,10 @@
 {
     "meta": {
-        "uuid": "00000000-0000-0000-0000-000000000000",
-        "name": "Amethyst-Template",
+        "uuid": "796eec47-d8d6-4ee9-ac1f-ea6854025b38",
+        "namespace": "ryd_modmenu",
+        "name": "ModMenu",
         "version": "0.0.0-dev",
-        "author": "FrederoxDev",
+        "author": "ryd3v",
         "dependencies": [
             {
                 "dependency_uuid": "e56c3987-fd4a-4590-9923-a07fc4be7250",
